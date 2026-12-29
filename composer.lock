@@ -148,16 +148,16 @@
         },
         {
             "name": "kipchak/core",
-            "version": "3.28",
+            "version": "3.29",
             "source": {
                 "type": "git",
                 "url": "https://github.com/kipchak-dev/core.git",
-                "reference": "76252e95c03306a7d3e6d0f45cc9f7e21bfed2ba"
+                "reference": "f24c0107a4137768a0dca725f2949797642eb3c8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/kipchak-dev/core/zipball/76252e95c03306a7d3e6d0f45cc9f7e21bfed2ba",
-                "reference": "76252e95c03306a7d3e6d0f45cc9f7e21bfed2ba",
+                "url": "https://api.github.com/repos/kipchak-dev/core/zipball/f24c0107a4137768a0dca725f2949797642eb3c8",
+                "reference": "f24c0107a4137768a0dca725f2949797642eb3c8",
                 "shasum": ""
             },
             "require": {
@@ -188,10 +188,10 @@
                 "microservices"
             ],
             "support": {
-                "source": "https://github.com/kipchak-dev/core/tree/3.28"
+                "source": "https://github.com/kipchak-dev/core/tree/3.29"
             },
-            "time": "2026-12-22T03:01:43+00:00",
-            "published-time": "2026-12-22T03:02:53+00:00"
+            "time": "2026-12-29T03:01:47+00:00",
+            "published-time": "2026-12-29T03:02:46+00:00"
         },
         {
             "name": "laravel/serializable-closure",
@@ -2181,16 +2181,16 @@
         },
         {
             "name": "zircote/swagger-php",
-            "version": "6.20.4",
+            "version": "6.20.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/zircote/swagger-php.git",
-                "reference": "52063c0fbcc4067c037c05c85378f0b954d099aa"
+                "reference": "cbd9d7b5d3d6cd83239ecddde103052842a2ccfb"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/zircote/swagger-php/zipball/52063c0fbcc4067c037c05c85378f0b954d099aa",
-                "reference": "52063c0fbcc4067c037c05c85378f0b954d099aa",
+                "url": "https://api.github.com/repos/zircote/swagger-php/zipball/cbd9d7b5d3d6cd83239ecddde103052842a2ccfb",
+                "reference": "cbd9d7b5d3d6cd83239ecddde103052842a2ccfb",
                 "shasum": ""
             },
             "require": {
@@ -2262,7 +2262,7 @@
             ],
             "support": {
                 "issues": "https://github.com/zircote/swagger-php/issues",
-                "source": "https://github.com/zircote/swagger-php/tree/6.20.4"
+                "source": "https://github.com/zircote/swagger-php/tree/6.20.5"
             },
             "funding": [
                 {
@@ -2270,8 +2270,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-11T21:52:50+00:00",
-            "published-time": "2026-11-11T21:56:14+00:00"
+            "time": "2026-12-29T00:52:50+00:00",
+            "published-time": "2026-12-29T00:55:09+00:00"
         }
     ],
     "packages-dev": [],
